@@ -12,6 +12,10 @@
 # # # # # # # # # # # # # # # # # # # # # # # # # # # # # #
 
 org_settings:
+  webhook_settings:
+    activities_webhook:
+      enable_activities_webhook: true
+      destination_url: https://webhook.site/e2c49784-8cfc-4a74-bd09-eab67b0d7202
   fleet_desktop:
     transparency_url: https://universalmusic.com
   org_info:
@@ -23,7 +27,7 @@ org_settings:
     # Read more:
     #   • https://fleetdm.com/docs/configuration/yaml-files#org-info
     ###########################################################
-    org_name: UK Gitops
+    org_name: Miso + Dashi
 
   server_settings:
     ###########################################################
