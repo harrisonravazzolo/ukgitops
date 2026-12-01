@@ -171,9 +171,22 @@ software:
     #   categories:
     #     - Communication
     #     - Productivity
+    - slug: google-chrome/darwin # Google Chrome for macOS
+      self_service: true
+      setup_experience: true
 
     # Windows apps
     # …
+    - slug: google-chrome/windows # Google Chrome for Windows (x64)
+      self_service: true
+      setup_experience: true
+      labels_include_any:
+        - "x86-based Windows hosts"
+    - slug: google-chrome-arm64/windows # Google Chrome for Windows (ARM64)
+      self_service: true
+      setup_experience: true
+      labels_include_any:
+        - "ARM-based Windows hosts"
     # - slug: slack/windows # Slack for Windows
     #   self_service: true
     #   setup_experience: true
